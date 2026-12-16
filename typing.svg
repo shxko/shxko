@@ -7,7 +7,12 @@
     </linearGradient>
     <clipPath id="typing" clipPathUnits="objectBoundingBox">
       <rect width="1" height="1">
-        <animate attributeName="width" values="0;1;1" keyTimes="0;0.7;1" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="width"
+values="0;.05;.10;.15;.20;.25;.30;.35;.40;.45;.50;.55;.60;.65;.70;.75;.80;.85;.90;.95;1;1"
+keyTimes="0;.035;.07;.105;.14;.175;.21;.245;.28;.315;.35;.385;.42;.455;.49;.525;.56;.595;.63;.665;.7;1"
+calcMode="discrete"
+dur="4s"
+repeatCount="indefinite"/> values="0;1;1" keyTimes="0;0.7;1" dur="4s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
