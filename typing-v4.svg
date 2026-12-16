@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="50" viewBox="0 0 550 50">
+
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="90" x2="460" y1="0" y2="0">
+      <stop offset="0%" stop-color="#E5D8C3"/>
+      <stop offset="50%" stop-color="#C59589"/>
+      <stop offset="100%" stop-color="#A46C64"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text {
+      font-family: 'Courier New', monospace;
+      font-size: 20px;
+      text-anchor: middle;
+      fill: url(#ink);
+      white-space: pre;
+    }
+
+    tspan {
+      opacity: 0;
+      animation: typing 32s step-end infinite,
+                 deleting 32s step-end infinite;
+      animation-delay:
+        calc(var(--start) + var(--i) * 0.1s),
+        calc(var(--start) + 7.8s - var(--i) * 0.1s);
+    }
+
+    @keyframes typing {
+      0% { opacity: 1; }
+      25%, 100% { opacity: 0; }
+    }
+
+    @keyframes deleting {
+      0% { visibility: hidden; }
+      25%, 100% { visibility: visible; }
+    }
+
+    tspan:nth-child(1) { --i: 1; }
+    tspan:nth-child(2) { --i: 2; }
+    tspan:nth-child(3) { --i: 3; }
+    tspan:nth-child(4) { --i: 4; }
+    tspan:nth-child(5) { --i: 5; }
+    tspan:nth-child(6) { --i: 6; }
+    tspan:nth-child(7) { --i: 7; }
+    tspan:nth-child(8) { --i: 8; }
+    tspan:nth-child(9) { --i: 9; }
+    tspan:nth-child(10) { --i: 10; }
+    tspan:nth-child(11) { --i: 11; }
+    tspan:nth-child(12) { --i: 12; }
+    tspan:nth-child(13) { --i: 13; }
+    tspan:nth-child(14) { --i: 14; }
+    tspan:nth-child(15) { --i: 15; }
+    tspan:nth-child(16) { --i: 16; }
+    tspan:nth-child(17) { --i: 17; }
+    tspan:nth-child(18) { --i: 18; }
+    tspan:nth-child(19) { --i: 19; }
+    tspan:nth-child(20) { --i: 20; }
+    tspan:nth-child(21) { --i: 21; }
+    tspan:nth-child(22) { --i: 22; }
+    tspan:nth-child(23) { --i: 23; }
+    tspan:nth-child(24) { --i: 24; }
+    tspan:nth-child(25) { --i: 25; }
+    tspan:nth-child(26) { --i: 26; }
+    tspan:nth-child(27) { --i: 27; }
+    tspan:nth-child(28) { --i: 28; }
+    tspan:nth-child(29) { --i: 29; }
+    tspan:nth-child(30) { --i: 30; }
+    tspan:nth-child(31) { --i: 31; }
+  </style>
+
+  <text x="275" y="32" style="--start:0s" xml:space="preserve"><tspan>T</tspan><tspan>h</tspan><tspan>e</tspan><tspan> </tspan><tspan>n</tspan><tspan>i</tspan><tspan>g</tspan><tspan>h</tspan><tspan>t</tspan><tspan>s</tspan><tspan> </tspan><tspan>a</tspan><tspan>r</tspan><tspan>e</tspan><tspan> </tspan><tspan>g</tspan><tspan>e</tspan><tspan>t</tspan><tspan>t</tspan><tspan>i</tspan><tspan>n</tspan><tspan>g</tspan><tspan> </tspan><tspan>c</tspan><tspan>o</tspan><tspan>l</tspan><tspan>d</tspan><tspan>e</tspan><tspan>r</tspan><tspan>.</tspan><tspan>.</tspan></text>
+
+  <text x="275" y="32" style="--start:8s" xml:space="preserve"><tspan>T</tspan><tspan>h</tspan><tspan>e</tspan><tspan> </tspan><tspan>c</tspan><tspan>i</tspan><tspan>g</tspan><tspan>a</tspan><tspan>r</tspan><tspan>e</tspan><tspan>t</tspan><tspan>t</tspan><tspan>e</tspan><tspan>s</tspan><tspan> </tspan><tspan>b</tspan><tspan>u</tspan><tspan>r</tspan><tspan>n</tspan><tspan> </tspan><tspan>s</tspan><tspan>l</tspan><tspan>o</tspan><tspan>w</tspan><tspan>,</tspan></text>
+
+  <text x="275" y="32" style="--start:16s" xml:space="preserve"><tspan>E</tspan><tspan>v</tspan><tspan>e</tspan><tspan>r</tspan><tspan>y</tspan><tspan>o</tspan><tspan>n</tspan><tspan>e</tspan><tspan> </tspan><tspan>b</tspan><tspan>e</tspan><tspan>c</tspan><tspan>a</tspan><tspan>m</tspan><tspan>e</tspan><tspan> </tspan><tspan>a</tspan><tspan> </tspan><tspan>m</tspan><tspan>e</tspan><tspan>m</tspan><tspan>o</tspan><tspan>r</tspan><tspan>y</tspan><tspan>,</tspan></text>
+
+  <text x="275" y="32" style="--start:24s" xml:space="preserve"><tspan>I</tspan><tspan> </tspan><tspan>j</tspan><tspan>u</tspan><tspan>s</tspan><tspan>t</tspan><tspan> </tspan><tspan>n</tspan><tspan>e</tspan><tspan>v</tspan><tspan>e</tspan><tspan>r</tspan><tspan> </tspan><tspan>l</tspan><tspan>e</tspan><tspan>a</tspan><tspan>r</tspan><tspan>n</tspan><tspan>e</tspan><tspan>d</tspan><tspan> </tspan><tspan>t</tspan><tspan>o</tspan><tspan> </tspan><tspan>l</tspan><tspan>e</tspan><tspan>t</tspan><tspan> </tspan><tspan>g</tspan><tspan>o</tspan><tspan>.</tspan></text>
+
+</svg>
