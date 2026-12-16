@@ -67,13 +67,14 @@
     tspan:nth-child(29) { --i: 29; }
     tspan:nth-child(30) { --i: 30; }
     tspan:nth-child(31) { --i: 31; }
+    tspan:nth-child(32) { --i: 32; }
   </style>
 
   <text x="275" y="32" style="--start:0s" xml:space="preserve"><tspan>T</tspan><tspan>h</tspan><tspan>e</tspan><tspan> </tspan><tspan>n</tspan><tspan>i</tspan><tspan>g</tspan><tspan>h</tspan><tspan>t</tspan><tspan>s</tspan><tspan> </tspan><tspan>a</tspan><tspan>r</tspan><tspan>e</tspan><tspan> </tspan><tspan>g</tspan><tspan>e</tspan><tspan>t</tspan><tspan>t</tspan><tspan>i</tspan><tspan>n</tspan><tspan>g</tspan><tspan> </tspan><tspan>c</tspan><tspan>o</tspan><tspan>l</tspan><tspan>d</tspan><tspan>e</tspan><tspan>r</tspan><tspan>.</tspan><tspan>.</tspan></text>
 
   <text x="275" y="32" style="--start:8s" xml:space="preserve"><tspan>T</tspan><tspan>h</tspan><tspan>e</tspan><tspan> </tspan><tspan>c</tspan><tspan>i</tspan><tspan>g</tspan><tspan>a</tspan><tspan>r</tspan><tspan>e</tspan><tspan>t</tspan><tspan>t</tspan><tspan>e</tspan><tspan>s</tspan><tspan> </tspan><tspan>b</tspan><tspan>u</tspan><tspan>r</tspan><tspan>n</tspan><tspan> </tspan><tspan>s</tspan><tspan>l</tspan><tspan>o</tspan><tspan>w</tspan><tspan>,</tspan></text>
 
-  <text x="275" y="32" style="--start:16s" xml:space="preserve"><tspan>E</tspan><tspan>v</tspan><tspan>e</tspan><tspan>r</tspan><tspan>y</tspan><tspan>o</tspan><tspan>n</tspan><tspan>e</tspan><tspan> </tspan><tspan>b</tspan><tspan>e</tspan><tspan>c</tspan><tspan>a</tspan><tspan>m</tspan><tspan>e</tspan><tspan> </tspan><tspan>a</tspan><tspan> </tspan><tspan>m</tspan><tspan>e</tspan><tspan>m</tspan><tspan>o</tspan><tspan>r</tspan><tspan>y</tspan><tspan>,</tspan></text>
+  <text x="275" y="32" style="--start:16s" xml:space="preserve"><tspan>E</tspan><tspan>v</tspan><tspan>e</tspan><tspan>r</tspan><tspan>y</tspan><tspan>o</tspan><tspan>n</tspan><tspan>e</tspan><tspan> </tspan><tspan>b</tspan><tspan>e</tspan><tspan>c</tspan><tspan>a</tspan><tspan>m</tspan><tspan>e</tspan><tspan> </tspan><tspan>a</tspan><tspan> </tspan><tspan>v</tspan><tspan>i</tspan><tspan>v</tspan><tspan>i</tspan><tspan>d</tspan><tspan> </tspan><tspan>m</tspan><tspan>e</tspan><tspan>m</tspan><tspan>o</tspan><tspan>r</tspan><tspan>y</tspan><tspan>.</tspan><tspan>.</tspan></text>
 
   <text x="275" y="32" style="--start:24s" xml:space="preserve"><tspan>I</tspan><tspan> </tspan><tspan>j</tspan><tspan>u</tspan><tspan>s</tspan><tspan>t</tspan><tspan> </tspan><tspan>n</tspan><tspan>e</tspan><tspan>v</tspan><tspan>e</tspan><tspan>r</tspan><tspan> </tspan><tspan>l</tspan><tspan>e</tspan><tspan>a</tspan><tspan>r</tspan><tspan>n</tspan><tspan>e</tspan><tspan>d</tspan><tspan> </tspan><tspan>t</tspan><tspan>o</tspan><tspan> </tspan><tspan>l</tspan><tspan>e</tspan><tspan>t</tspan><tspan> </tspan><tspan>g</tspan><tspan>o</tspan><tspan>.</tspan></text>
 
