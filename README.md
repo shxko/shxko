@@ -4,15 +4,8 @@
 
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&redirect=true">
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false">
-
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31riqcmoglmsrinrtuobuotxkuki&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false">
 </a>
-
-</p>
-
-<br clear="all">
-
-
 </p>
 <img src="./_27-ezgif.com-optimize.gif" width="1000" align="left" vspace="110">
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">
